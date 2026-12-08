@@ -1,0 +1,139 @@
+/* ===== Visit Terengganu - style.css ===== */
+
+/* General page style */
+body {
+  font-family: Arial, sans-serif;
+  color: #222222;
+  background-color: #f2f7f6;
+  margin: 0;
+}
+
+/* Header and heading decorations */
+header {
+  background-color: #0b5563;
+  color: #ffffff;
+  text-align: center;
+  padding: 25px;
+}
+
+/* overline on h1 */
+h1 {
+  text-decoration: overline;
+}
+
+/* underline on h2 */
+h2 {
+  text-decoration: underline;
+  color: #0b5563;
+}
+
+/* Navigation bar */
+nav ul {
+  list-style-type: none;  /* remove bullets */
+  margin: 0;
+  padding: 0;
+  background-color: #083d48;
+  text-align: center;
+}
+
+nav li {
+  display: inline-block;
+}
+
+nav a {
+  display: block;
+  padding: 12px 20px;
+  text-decoration: none;  /* remove underline */
+  text-transform: uppercase;
+}
+
+/* Link states (order: link, visited, hover, active) */
+a:link {
+  color: #0b6f8a;
+}
+a:visited {
+  color: #7a4fa0;
+}
+a:hover {
+  color: #d35400;
+}
+a:active {
+  color: #c0392b;
+}
+
+/* Navigation links: white text, background changes on hover */
+nav a:link,
+nav a:visited {
+  color: #ffffff;
+}
+nav a:hover {
+  background-color: #e8a33d;
+  color: #083d48;
+}
+
+/* Sections (ID selectors) */
+#destinations {
+  width: 90%;
+  margin: 20px auto;
+}
+
+#video {
+  width: 90%;
+  margin: 20px auto;
+  text-align: center;
+}
+
+#trip {
+  width: 90%;
+  margin: 20px auto;
+}
+
+/* Cards and prices (class selectors) */
+.card {
+  background-color: #ffffff;
+  border: 1px solid #b9d6d3;
+  padding: 10px 15px;
+  margin-bottom: 15px;
+}
+
+.old-price {
+  text-decoration: line-through;  /* old price crossed out */
+  color: #888888;
+}
+
+.price {
+  font-weight: bold;
+  color: #1e8449;
+}
+
+.center {
+  text-align: center;
+}
+
+/* Video: scales on small screens */
+video {
+  max-width: 100%;
+  height: auto;
+}
+
+/* Trip form */
+.trip-form {
+  background-color: #e3f1ef;
+  border: 2px solid #0b5563;
+  padding: 15px;
+  width: 90%;
+  max-width: 500px;
+}
+
+/* Footer */
+footer {
+  background-color: #083d48;
+  color: #ffffff;
+  text-align: center;
+  padding: 15px;
+}
+
+footer a:link,
+footer a:visited {
+  color: #f6c872;
+}
